@@ -440,6 +440,13 @@ export const tools = [
       'Spinning name picker for standups, draws and raffles — paste a list, spin, and pick what happens to the winner: stay on the wheel, park in a standby queue that releases the longest-waiting name, or drop off entirely. The whole wheel exports and imports as JSON.',
     link: 'https://vip-in-the-cloud.dev/wheel-of-names/',
   },
+  {
+    icon: 'Network',
+    title: 'Chart Your Org',
+    description:
+      'Editable org chart builder — colour-coded department and team boxes, open positions, and drag-and-drop that tells a restructure (the team moves too) from a role change (the old seat stays open). Configurable levels, focus-on-team zoom and PNG/PDF export.',
+    link: 'https://vip-in-the-cloud.dev/chartyourorg/',
+  },
 ];
 
 const flickrPhoto = (id, secret, title) => ({

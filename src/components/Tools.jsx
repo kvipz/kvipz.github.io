@@ -1,5 +1,5 @@
 import { tools } from '../data/resume';
-import { Mic2, SlidersHorizontal, Grid2x2, CalendarRange, BookOpen, Shuffle, Disc3, ExternalLink } from 'lucide-react';
+import { Mic2, SlidersHorizontal, Grid2x2, CalendarRange, BookOpen, Shuffle, Disc3, Network, ExternalLink } from 'lucide-react';
 
 const icons = {
   Mic2,
@@ -9,6 +9,7 @@ const icons = {
   BookOpen,
   Shuffle,
   Disc3,
+  Network,
 };
 
 export default function Tools() {
